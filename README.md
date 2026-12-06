@@ -43,6 +43,10 @@ Please refer to our [installation guide](./docs/INSTALLING.md).
 ## Supported websites
 Refer to our [bypassed list](./docs/Bypassed.md).
 
+## Development and contributing
+
+See the [developer guide](./DEVELOPER.md) for setup, local builds, debugging, and validation, and the [contribution guide](./CONTRIBUTING.md) for the pull-request process.
+
 ## About
 ### What is FastForward?
 FastForward is the successor of Universal Bypass (see below), a browser extension that can bypass annoying link shorteners, so you don't need to waste your time _trying_ to get to the final link. You can see the extension in action on [our official website](https://fastforward.team/example-links).

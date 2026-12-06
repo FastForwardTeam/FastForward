@@ -30,3 +30,14 @@ When submitting a pull please take care that:
 - Follow the pull request template
 
 Consider joining the [Discord](https://discord.gg/RSAf7b5njt) so that we can discuss the PR in real time.
+
+## Getting started
+
+1. Fork `FastForwardTeam/FastForward` and clone your fork.
+2. Install dependencies from the repository root with `npm ci`.
+3. Create a descriptive branch for your change.
+4. Follow [DEVELOPER.md](DEVELOPER.md) to build and load the extension locally.
+5. Run `npm run lint`, build the relevant browser target, and test your change.
+6. Push the branch to your fork and open a pull request against `main`.
+
+Keep commits focused and use descriptive commit messages. Link the related issue in the PR description and complete the pull-request template, including the browsers you tested. Documentation-only changes can note that browser testing was not applicable.

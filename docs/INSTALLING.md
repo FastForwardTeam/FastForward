@@ -116,12 +116,8 @@ Please follow [the instructions here](https://github.com/FastForwardTeam/release
 9. Add FastForward.
 
 ## Building the extension
-1. Clone this reposirory;
-2. Navigate to `scripts` folder;
-3. Run `npm ci`, make sure you have both latest node.js and npm installed;
-4. Build the extension by running `npm run build {firefox|chromium|all} {none|nover|ver}`.
 
-Example: Building for chrome: `npm run build chromium nover`.
+See the [developer guide](../DEVELOPER.md) for the current setup, build commands, output directories, and debugging instructions. Dependencies are installed with `npm ci` from the repository root, and the build script is run with `node scripts/build.js {firefox|chromium|all} {nover|ver}`.
 
 ## Troubleshooting
 <details> <summary> "Manifest version 2 is deprecated, and support will be removed in 2023. See https://developer.chrome.com/blog/mv2-transition/ for more details." </summary>
