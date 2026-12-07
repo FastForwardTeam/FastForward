@@ -2,11 +2,11 @@
   "type": "module",
   "devDependencies": {
     "ejs": "^3.1.9",
-    "eslint": "^8.37.0",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^8.8.0",
     "fs-extra": "^11.1.1",
     "prettier": "^2.8.7",
-    "web-ext": "^7.6.2"
+    "web-ext": "^10.9.0"
   },
   "scripts": {
     "lint": "eslint",
